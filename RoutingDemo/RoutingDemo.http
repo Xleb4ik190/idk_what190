@@ -1,6 +1,0 @@
-@RoutingDemo_HostAddress = http://localhost:5135
-
-GET {{RoutingDemo_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###
