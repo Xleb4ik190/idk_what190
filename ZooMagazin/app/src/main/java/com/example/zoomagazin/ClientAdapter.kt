@@ -7,33 +7,31 @@ import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
 
 class ClientAdapter(
-    private val items: MutableList<Client>,
-    private val listener: OnItemClick
-) : RecyclerView.Adapter<ClientAdapter.ClientViewHolder>() {
+    private val items: MutableList<UserEntity>,
+    private val listener: OnUserClick
+) : RecyclerView.Adapter<ClientAdapter.UserViewHolder>() {
 
-    interface OnItemClick {
-        fun onClick(c: Client)
-        fun onLongClick(c: Client)
+    interface OnUserClick {
+        fun onClick(c: UserEntity)
+        fun onLongClick(c: UserEntity)
     }
 
-    class ClientViewHolder(view: View) : RecyclerView.ViewHolder(view) {
+    class UserViewHolder(view: View) : RecyclerView.ViewHolder(view) {
         val tvName: TextView = view.findViewById(R.id.tvName)
         val tvPhone: TextView = view.findViewById(R.id.tvPhone)
         val tvAddress: TextView = view.findViewById(R.id.tvAddress)
     }
 
-    override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): ClientViewHolder {
+    override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): UserViewHolder {
         val view = LayoutInflater.from(parent.context)
             .inflate(R.layout.item_client, parent, false)
-        return ClientViewHolder(view)
+        return UserViewHolder(view)
     }
 
-    override fun onBindViewHolder(holder: ClientViewHolder, position: Int) {
+    override fun onBindViewHolder(holder: UserViewHolder, position: Int) {
         val c = items[position]
-        val fullName = "${c.lastName} ${c.firstName}" +
-                (if (!c.patronymic.isNullOrEmpty()) " ${c.patronymic}" else "")
-        holder.tvName.text = fullName
-        holder.tvPhone.text = c.phoneNumber
+        holder.tvName.text = c.fullName
+        holder.tvPhone.text = c.phone
         holder.tvAddress.text = c.address ?: ""
         holder.tvAddress.visibility = if (c.address.isNullOrEmpty()) View.GONE else View.VISIBLE
 

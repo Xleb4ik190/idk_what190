@@ -94,14 +94,24 @@ class ShopActivity : BaseActivity() {
         if (cartItems.isEmpty()) return
         val total = cartItems.sumOf { it.product.price * it.quantity }
 
-        // Сохраняем в БД и обновляем склад
         lifecycleScope.launch {
             withContext(Dispatchers.IO) {
-                // 1. Создаем заказ
-                db.shopDao().insertOrder(
-                    OrderEntity(customerName = "Покупатель", totalPrice = total, status = "В сборке")
+                // 1. Создаем пользователя (или берем существующего).
+                // Для примера создаем клиента "Иванов И.И." и получаем его ID из БД.
+                val userId = db.shopDao().insertUser(
+                    UserEntity(name = "Иванов И.И.", phone = "+79990000000")
                 )
-                // 2. Списываем товары со склада
+
+                // 2. Создаем заказ с привязкой к пользователю (userId)
+                db.shopDao().insertOrder(
+                    OrderEntity(
+                        userId = userId.toInt(), // Передаем ID пользователя
+                        totalPrice = total,
+                        status = "PROCESSING" // Статус должен совпадать с enum (PROCESSING)
+                    )
+                )
+
+                // 3. Списываем товары со склада
                 for (item in cartItems) {
                     val currentQty = db.shopDao().getQuantity(item.product.id) ?: 0
                     val newQty = (currentQty - item.quantity).coerceAtLeast(0)

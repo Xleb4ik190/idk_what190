@@ -3,17 +3,21 @@ package com.example.zoomagazin
 import android.content.Intent
 import android.os.Bundle
 import android.widget.TextView
+import androidx.lifecycle.lifecycleScope
 import com.google.android.material.button.MaterialButton
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 
 class MainActivity : BaseActivity() {
 
-    private lateinit var repo: PetCareRepository
+    private lateinit var db: AppDatabase
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)
 
-        repo = PetCareRepository(this)
+        db = AppDatabase.getDatabase(this)
 
         findViewById<MaterialButton>(R.id.btnClients).setOnClickListener {
             startActivity(Intent(this, ClientsActivity::class.java))
@@ -40,7 +44,11 @@ class MainActivity : BaseActivity() {
 
     override fun onResume() {
         super.onResume()
-        findViewById<TextView>(R.id.tvClientsCount).text = repo.getClientsCount().toString()
-        findViewById<TextView>(R.id.tvPetsCount).text = repo.getPetsCount().toString()
+        lifecycleScope.launch {
+            val clientsCount = withContext(Dispatchers.IO) { db.shopDao().getUsersCount() }
+            val petsCount = withContext(Dispatchers.IO) { db.shopDao().getPetsCount() }
+            findViewById<TextView>(R.id.tvClientsCount).text = clientsCount.toString()
+            findViewById<TextView>(R.id.tvPetsCount).text = petsCount.toString()
+        }
     }
 }

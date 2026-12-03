@@ -27,9 +27,10 @@ class OrderAdapter(
         val order = orders[position]
 
         holder.tvId.text = "Заказ #${order.id}"
+        // order.customerName теперь содержит имя из таблицы users (благодаря JOIN в БД)
         holder.tvInfo.text = "${order.customerName} • ${order.totalPrice} ₽"
 
-        // Настраиваем бейдж
+        // Настраиваем бейдж в зависимости от статуса
         holder.tvStatus.text = order.status.title
         when (order.status) {
             OrderStatus.PROCESSING -> {
@@ -37,7 +38,7 @@ class OrderAdapter(
                 holder.tvStatus.setTextColor(holder.itemView.context.getColor(R.color.warning))
             }
             OrderStatus.COMPLETED -> {
-                // Используем зеленый цвет для завершенных
+                // "Завершён" — делаем зелёным, как успешный заказ
                 holder.tvStatus.setBackgroundResource(R.drawable.bg_badge_success)
                 holder.tvStatus.setTextColor(holder.itemView.context.getColor(R.color.success))
             }

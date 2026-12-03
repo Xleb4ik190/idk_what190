@@ -1,98 +1,136 @@
 package com.example.zoomagazin
 
-import android.app.AlertDialog
 import android.os.Bundle
+import android.widget.ArrayAdapter
+import android.widget.AutoCompleteTextView
 import android.widget.EditText
 import android.widget.ImageView
 import android.widget.TextView
 import android.widget.Toast
-import com.google.android.material.button.MaterialButton
+import androidx.lifecycle.lifecycleScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 
 class AddEditPetActivity : BaseActivity() {
+
+    private lateinit var db: AppDatabase
+    private var usersList = listOf<UserEntity>()
+    private var selectedUserId: Int = -1
+    private var petId: Int = -1
 
     companion object {
         const val EXTRA_ID = "extra_pet_id"
     }
 
-    private lateinit var repo: PetCareRepository
-    private var editId = -1L
-
-    private lateinit var etName: EditText
-    private lateinit var etType: EditText
-    private lateinit var etBreed: EditText
-    private lateinit var etOwnerId: EditText
-    private lateinit var btnDelete: MaterialButton
-
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_add_edit_pet)
 
-        repo = PetCareRepository(this)
-        editId = intent.getLongExtra(EXTRA_ID, -1L)
-
-        etName = findViewById(R.id.etName)
-        etType = findViewById(R.id.etType)
-        etBreed = findViewById(R.id.etBreed)
-        etOwnerId = findViewById(R.id.etOwnerId)
-        btnDelete = findViewById(R.id.btnDelete)
+        db = AppDatabase.getDatabase(this)
+        petId = intent.getIntExtra(EXTRA_ID, -1)
 
         val tvTitle = findViewById<TextView>(R.id.tvTitle)
-        if (editId != -1L) {
-            tvTitle.text = "Редактировать питомца"
-            btnDelete.visibility = android.view.View.VISIBLE
-            loadPet()
-        } else {
-            tvTitle.text = "Новый питомец"
-        }
+        tvTitle.text = if (petId == -1) "Новый питомец" else "Редактировать"
 
         findViewById<ImageView>(R.id.btnBack).setOnClickListener { finish() }
-        findViewById<MaterialButton>(R.id.btnSave).setOnClickListener { save() }
-        btnDelete.setOnClickListener { showDeleteConfirmation() }
-    }
 
-    private fun loadPet() {
-        val p = repo.getPetById(editId) ?: return
-        etName.setText(p.name)
-        etType.setText(p.type)
-        etBreed.setText(p.breed ?: "")
-        etOwnerId.setText(p.ownerId.toString())
-    }
+        val etName = findViewById<EditText>(R.id.etName)
+        val etSpecies = findViewById<EditText>(R.id.etSpecies)
+        val etBreed = findViewById<EditText>(R.id.etBreed)
+        val actvOwner = findViewById<AutoCompleteTextView>(R.id.actvOwner)
+        val btnSave = findViewById<com.google.android.material.button.MaterialButton>(R.id.btnSave)
 
-    private fun save() {
-        val name = etName.text.toString().trim()
-        val type = etType.text.toString().trim()
-        val breed = etBreed.text.toString().trim().ifEmpty { null }
-        val ownerIdStr = etOwnerId.text.toString().trim()
+        // Загружаем клиентов из БД и настраиваем выпадающий список
+        loadUsers(actvOwner)
 
-        if (name.isEmpty()) { etName.error = "Введите кличку"; return }
-        if (type.isEmpty()) { etType.error = "Введите вид"; return }
-        if (ownerIdStr.isEmpty()) { etOwnerId.error = "Введите ID владельца"; return }
-
-        val ownerId = ownerIdStr.toLongOrNull()
-        if (ownerId == null) { etOwnerId.error = "Некорректный ID"; return }
-
-        val p = Pet(editId, name, type, breed, ownerId)
-
-        if (editId == -1L) {
-            repo.insertPet(p)
-            Toast.makeText(this, "Питомец добавлен", Toast.LENGTH_SHORT).show()
-        } else {
-            repo.updatePet(p)
-            Toast.makeText(this, "Питомец обновлён", Toast.LENGTH_SHORT).show()
-        }
-        finish()
-    }
-
-    private fun showDeleteConfirmation() {
-        AlertDialog.Builder(this)
-            .setTitle("Удалить питомца?")
-            .setMessage("Это действие нельзя отменить.")
-            .setPositiveButton("Удалить") { _, _ ->
-                repo.deletePet(editId)
-                Toast.makeText(this, "Питомец удалён", Toast.LENGTH_SHORT).show()
-                finish()
+        // При выборе клиента в списке — запоминаем его ID из БД
+        actvOwner.setOnItemClickListener { _, _, position, _ ->
+            if (position < usersList.size) {
+                selectedUserId = usersList[position].id
             }
-            .setNegativeButton("Отмена", null)
-            .show()
+        }
+
+        // Клик по полю открывает список
+        actvOwner.setOnClickListener {
+            actvOwner.showDropDown()
+        }
+
+        // Если редактируем — заполняем поля
+        if (petId != -1) {
+            loadPetData(petId, etName, etSpecies, etBreed, actvOwner)
+        }
+
+        btnSave.setOnClickListener {
+            val name = etName.text.toString().trim()
+            val species = etSpecies.text.toString().trim()
+            val breed = etBreed.text.toString().trim()
+
+            if (name.isEmpty() || species.isEmpty() || selectedUserId == -1) {
+                Toast.makeText(this, "Заполните все поля и выберите владельца", Toast.LENGTH_SHORT).show()
+                return@setOnClickListener
+            }
+
+            savePet(name, species, breed, selectedUserId)
+        }
+    }
+
+    private fun loadUsers(actvOwner: AutoCompleteTextView) {
+        lifecycleScope.launch {
+            var dbUsers = withContext(Dispatchers.IO) { db.shopDao().getAllUsers() }
+
+            // Если в базе нет клиентов — создаем одного для теста
+            if (dbUsers.isEmpty()) {
+                withContext(Dispatchers.IO) {
+                    db.shopDao().insertUser(UserEntity(name = "Иванов И.И.", phone = "+79990000000"))
+                }
+                dbUsers = withContext(Dispatchers.IO) { db.shopDao().getAllUsers() }
+            }
+            usersList = dbUsers
+
+            // Берем ТОЛЬКО имена из базы данных
+            val userNames = usersList.map { it.name }
+
+            // Создаем адаптер и подключаем к полю
+            val adapter = ArrayAdapter(this@AddEditPetActivity, android.R.layout.simple_dropdown_item_1line, userNames)
+            actvOwner.setAdapter(adapter)
+
+            // ВАЖНО: чтобы список открывался при клике, даже если поле пустое
+            actvOwner.threshold = 0
+        }
+    }
+
+    private fun loadPetData(id: Int, etName: EditText, etSpecies: EditText, etBreed: EditText, actvOwner: AutoCompleteTextView) {
+        lifecycleScope.launch {
+            val pet = withContext(Dispatchers.IO) { db.shopDao().getPetById(id) }
+            if (pet != null) {
+                etName.setText(pet.name)
+                etSpecies.setText(pet.species)
+                etBreed.setText(pet.breed)
+
+                selectedUserId = pet.ownerId
+                // Находим имя владельца в загруженном списке и ставим в поле
+                val ownerName = usersList.find { it.id == pet.ownerId }?.name ?: ""
+                actvOwner.setText(ownerName, false)
+            }
+        }
+    }
+
+    private fun savePet(name: String, species: String, breed: String, ownerId: Int) {
+        lifecycleScope.launch {
+            withContext(Dispatchers.IO) {
+                if (petId == -1) {
+                    db.shopDao().insertPet(
+                        PetEntity(name = name, species = species, breed = breed, ownerId = ownerId)
+                    )
+                } else {
+                    db.shopDao().updatePet(
+                        PetEntity(id = petId, name = name, species = species, breed = breed, ownerId = ownerId)
+                    )
+                }
+            }
+            Toast.makeText(this@AddEditPetActivity, "Сохранено", Toast.LENGTH_SHORT).show()
+            finish()
+        }
     }
 }

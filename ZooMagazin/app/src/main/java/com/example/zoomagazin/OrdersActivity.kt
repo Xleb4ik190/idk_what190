@@ -36,12 +36,16 @@ class OrdersActivity : BaseActivity() {
 
     private fun loadOrdersFromDb() {
         lifecycleScope.launch {
-            val dbOrders = withContext(Dispatchers.IO) { db.shopDao().getAllOrders() }
+            // Используем новый метод с JOIN, который сразу отдает имя клиента
+            val dbOrders = withContext(Dispatchers.IO) { db.shopDao().getAllOrdersWithUserNames() }
 
             orders.clear()
             for (o in dbOrders) {
+                // Безопасно конвертируем строку из БД в наш enum
                 val statusEnum = try { OrderStatus.valueOf(o.status) } catch (e: Exception) { OrderStatus.PROCESSING }
-                orders.add(Order(o.id, o.customerName, o.totalPrice, statusEnum, "Заказ из БД"))
+
+                // Передаем userName, полученный из таблицы users
+                orders.add(Order(o.id, o.userName, o.totalPrice, statusEnum, "Заказ из БД"))
             }
 
             val adapter = OrderAdapter(orders) { showOrderDetails(it) }
@@ -52,6 +56,7 @@ class OrdersActivity : BaseActivity() {
     private fun showOrderDetails(order: Order) {
         AlertDialog.Builder(this)
             .setTitle("Заказ #${order.id}")
+            // Здесь order.customerName теперь содержит реальное имя пользователя из БД
             .setMessage("Клиент: ${order.customerName}\nСумма: ${order.totalPrice} ₽\nСтатус: ${order.status.title}")
             .setPositiveButton("Завершить") { _, _ ->
                 updateStatusInDb(order.id, OrderStatus.COMPLETED)

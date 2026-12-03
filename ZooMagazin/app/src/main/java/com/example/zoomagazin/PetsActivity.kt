@@ -14,8 +14,11 @@ class PetsActivity : BaseActivity(), PetAdapter.OnPetClick {
 
     private lateinit var repo: PetCareRepository
     private lateinit var adapter: PetAdapter
-    private val pets = mutableListOf<Pet>()
 
+    private val pets = mutableListOf<Pet>()
+    companion object {
+        const val EXTRA_ID = "extra_pet_id"
+    }
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_pets)
@@ -47,6 +50,7 @@ class PetsActivity : BaseActivity(), PetAdapter.OnPetClick {
     }
 
     override fun onClick(p: Pet) {
+
         startActivity(Intent(this, AddEditPetActivity::class.java).apply {
             putExtra(AddEditPetActivity.EXTRA_ID, p.id)
         })
