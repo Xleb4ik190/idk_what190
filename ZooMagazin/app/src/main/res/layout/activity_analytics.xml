@@ -1,10 +1,151 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
-    android:id="@+id/main"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".AnalyticsActivity">
+    android:orientation="vertical"
+    android:background="@color/bg">
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+    <!-- Шапка -->
+    <include layout="@layout/partial_header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="16dp"
+        android:clipToPadding="false">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Карточка аналитики -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_card"
+                android:padding="16dp"
+                android:layout_marginBottom="12dp"
+                android:orientation="vertical">
+
+                <!-- Заголовок -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/dark"
+                    android:text="Выручка за неделю"/>
+
+                <!-- Контейнер для графика -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="120dp"
+                    android:orientation="horizontal"
+                    android:gravity="bottom"
+                    android:layout_marginTop="20dp"
+                    android:paddingBottom="8dp"
+                    android:baselineAligned="false">
+
+                    <!-- Столбики (Вариант А, с высотами в dp) -->
+                    <View android:layout_width="0dp" android:layout_height="48dp"
+                        android:layout_weight="1" android:layout_marginEnd="8dp"
+                        android:background="@drawable/bg_chart_bar"/>
+                    <View android:layout_width="0dp" android:layout_height="72dp"
+                        android:layout_weight="1" android:layout_marginEnd="8dp"
+                        android:background="@drawable/bg_chart_bar"/>
+                    <View android:layout_width="0dp" android:layout_height="36dp"
+                        android:layout_weight="1" android:layout_marginEnd="8dp"
+                        android:background="@drawable/bg_chart_bar"/>
+                    <View android:layout_width="0dp" android:layout_height="96dp"
+                        android:layout_weight="1" android:layout_marginEnd="8dp"
+                        android:background="@drawable/bg_chart_bar"/>
+                    <View android:layout_width="0dp" android:layout_height="60dp"
+                        android:layout_weight="1" android:layout_marginEnd="8dp"
+                        android:background="@drawable/bg_chart_bar"/>
+                    <View android:layout_width="0dp" android:layout_height="108dp"
+                        android:layout_weight="1" android:layout_marginEnd="8dp"
+                        android:background="@drawable/bg_chart_bar"/>
+                    <View android:layout_width="0dp" android:layout_height="84dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_chart_bar"/>
+                </LinearLayout>
+
+                <!-- Разделитель -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="@color/border"
+                    android:layout_marginTop="4dp"/>
+
+                <!-- Подписи дней недели -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="6dp">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        android:textSize="14sp"
+                        android:textColor="@color/text_muted"
+                        android:gravity="center"
+                        android:text="Пн"/>
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        android:textSize="14sp"
+                        android:textColor="@color/text_muted"
+                        android:gravity="center"
+                        android:text="Вт"/>
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        android:textSize="14sp"
+                        android:textColor="@color/text_muted"
+                        android:gravity="center"
+                        android:text="Ср"/>
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        android:textSize="14sp"
+                        android:textColor="@color/text_muted"
+                        android:gravity="center"
+                        android:text="Чт"/>
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        android:textSize="14sp"
+                        android:textColor="@color/text_muted"
+                        android:gravity="center"
+                        android:text="Пт"/>
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        android:textSize="14sp"
+                        android:textColor="@color/text_muted"
+                        android:gravity="center"
+                        android:text="Сб"/>
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        android:textSize="14sp"
+                        android:textColor="@color/text_muted"
+                        android:gravity="center"
+                        android:text="Вс"/>
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

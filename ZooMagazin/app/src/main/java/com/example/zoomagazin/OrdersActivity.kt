@@ -1,13 +1,73 @@
 package com.example.zoomagazin
 
+import android.app.AlertDialog
 import android.os.Bundle
+import android.widget.ImageView
 import android.widget.TextView
-import androidx.appcompat.app.AppCompatActivity
+import android.widget.Toast
+import androidx.lifecycle.lifecycleScope
+import androidx.recyclerview.widget.LinearLayoutManager
+import androidx.recyclerview.widget.RecyclerView
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 
-class OrdersActivity : AppCompatActivity() {
+class OrdersActivity : BaseActivity() {
+
+    private lateinit var db: AppDatabase
+    private val orders = mutableListOf<Order>()
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        val tv = TextView(this).apply { text = "📦 Экран Заказов"; textSize = 20f; setPadding(50, 50, 50, 50) }
-        setContentView(tv)
+        setContentView(R.layout.activity_orders)
+
+        db = AppDatabase.getDatabase(this)
+        findViewById<TextView>(R.id.tvTitle).text = "Заказы"
+        findViewById<ImageView>(R.id.btnBack).setOnClickListener { finish() }
+
+        val rv = findViewById<RecyclerView>(R.id.rvOrders)
+        rv.layoutManager = LinearLayoutManager(this)
+    }
+
+    override fun onResume() {
+        super.onResume()
+        loadOrdersFromDb()
+    }
+
+    private fun loadOrdersFromDb() {
+        lifecycleScope.launch {
+            val dbOrders = withContext(Dispatchers.IO) { db.shopDao().getAllOrders() }
+
+            orders.clear()
+            for (o in dbOrders) {
+                val statusEnum = try { OrderStatus.valueOf(o.status) } catch (e: Exception) { OrderStatus.PROCESSING }
+                orders.add(Order(o.id, o.customerName, o.totalPrice, statusEnum, "Заказ из БД"))
+            }
+
+            val adapter = OrderAdapter(orders) { showOrderDetails(it) }
+            findViewById<RecyclerView>(R.id.rvOrders).adapter = adapter
+        }
+    }
+
+    private fun showOrderDetails(order: Order) {
+        AlertDialog.Builder(this)
+            .setTitle("Заказ #${order.id}")
+            .setMessage("Клиент: ${order.customerName}\nСумма: ${order.totalPrice} ₽\nСтатус: ${order.status.title}")
+            .setPositiveButton("Завершить") { _, _ ->
+                updateStatusInDb(order.id, OrderStatus.COMPLETED)
+            }
+            .setNegativeButton("Отменить") { _, _ ->
+                updateStatusInDb(order.id, OrderStatus.CANCELLED)
+            }
+            .setNeutralButton("Закрыть", null)
+            .show()
+    }
+
+    private fun updateStatusInDb(orderId: Int, status: OrderStatus) {
+        lifecycleScope.launch {
+            withContext(Dispatchers.IO) { db.shopDao().updateOrderStatus(orderId, status.name) }
+            Toast.makeText(this@OrdersActivity, "Статус обновлен", Toast.LENGTH_SHORT).show()
+            loadOrdersFromDb()
+        }
     }
 }

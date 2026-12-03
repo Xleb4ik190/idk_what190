@@ -32,6 +32,8 @@
         <!-- Остальные экраны -->
         <activity android:name=".ClientsActivity" />
         <activity android:name=".AddEditClientActivity" />
+        <activity android:name=".AddEditPetActivity" />
+        <activity android:name=".AddEditAppointmentActivity" />
         <activity android:name=".PetsActivity" />
         <activity android:name=".AppointmentsActivity" />
         <activity android:name=".ShopActivity" />

@@ -3,27 +3,15 @@ package com.example.zoomagazin
 import android.content.Intent
 import android.os.Bundle
 import android.widget.TextView
-import androidx.appcompat.app.AppCompatActivity
 import com.google.android.material.button.MaterialButton
-import androidx.core.view.ViewCompat
-import androidx.core.view.WindowInsetsCompat
-import android.view.View
-class MainActivity : AppCompatActivity() {
+
+class MainActivity : BaseActivity() {
 
     private lateinit var repo: PetCareRepository
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)
-
-        val rootView = findViewById<View>(android.R.id.content)
-        ViewCompat.setOnApplyWindowInsetsListener(rootView) { view, insets ->
-            val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
-            // Добавляем отступ сверху (высота статус-бара)
-            view.setPadding(0, systemBars.top, 0, systemBars.bottom)
-            insets
-        }
-
 
         repo = PetCareRepository(this)
 
@@ -33,7 +21,6 @@ class MainActivity : AppCompatActivity() {
         findViewById<MaterialButton>(R.id.btnPets).setOnClickListener {
             startActivity(Intent(this, PetsActivity::class.java))
         }
-
         findViewById<MaterialButton>(R.id.btnAppointments).setOnClickListener {
             startActivity(Intent(this, AppointmentsActivity::class.java))
         }
@@ -53,7 +40,6 @@ class MainActivity : AppCompatActivity() {
 
     override fun onResume() {
         super.onResume()
-        // Обновляем счётчики при возврате
         findViewById<TextView>(R.id.tvClientsCount).text = repo.getClientsCount().toString()
         findViewById<TextView>(R.id.tvPetsCount).text = repo.getPetsCount().toString()
     }
