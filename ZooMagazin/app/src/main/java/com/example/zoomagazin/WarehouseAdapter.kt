@@ -8,7 +8,8 @@ import androidx.recyclerview.widget.RecyclerView
 
 class WarehouseAdapter(
     private val items: List<WarehouseItem>,
-    private val onClick: (WarehouseItem) -> Unit
+    private val onClick: (WarehouseItem) -> Unit,
+    private val onLongClick: (WarehouseItem) -> Unit // ДОБАВЛЕНО
 ) : RecyclerView.Adapter<WarehouseAdapter.WarehouseViewHolder>() {
 
     class WarehouseViewHolder(view: View) : RecyclerView.ViewHolder(view) {
@@ -30,7 +31,6 @@ class WarehouseAdapter(
         holder.tvInfo.text = "${item.category} • ${item.price} ₽"
         holder.tvBadge.text = "${item.quantity} шт."
 
-        // Если меньше 5 штук — красный (заканчивается), иначе зеленый (в наличии)
         if (item.quantity < 5) {
             holder.tvBadge.setBackgroundResource(R.drawable.bg_badge_danger)
             holder.tvBadge.setTextColor(holder.itemView.context.getColor(R.color.danger))
@@ -40,7 +40,13 @@ class WarehouseAdapter(
         }
 
         holder.itemView.setOnClickListener { onClick(item) }
+        // ДОБАВЛЕНО: обработка долгого нажатия
+        holder.itemView.setOnLongClickListener {
+            onLongClick(item)
+            true
+        }
     }
 
     override fun getItemCount() = items.size
+
 }

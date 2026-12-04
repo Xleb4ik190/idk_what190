@@ -8,7 +8,8 @@ import androidx.recyclerview.widget.RecyclerView
 
 class OrderAdapter(
     private val orders: List<Order>,
-    private val onClick: (Order) -> Unit
+    private val onClick: (Order) -> Unit,
+    private val onLongClick: (Order) -> Unit // <-- ДОБАВЛЕНО
 ) : RecyclerView.Adapter<OrderAdapter.OrderViewHolder>() {
 
     class OrderViewHolder(view: View) : RecyclerView.ViewHolder(view) {
@@ -27,10 +28,8 @@ class OrderAdapter(
         val order = orders[position]
 
         holder.tvId.text = "Заказ #${order.id}"
-        // order.customerName теперь содержит имя из таблицы users (благодаря JOIN в БД)
         holder.tvInfo.text = "${order.customerName} • ${order.totalPrice} ₽"
 
-        // Настраиваем бейдж в зависимости от статуса
         holder.tvStatus.text = order.status.title
         when (order.status) {
             OrderStatus.PROCESSING -> {
@@ -38,7 +37,6 @@ class OrderAdapter(
                 holder.tvStatus.setTextColor(holder.itemView.context.getColor(R.color.warning))
             }
             OrderStatus.COMPLETED -> {
-                // "Завершён" — делаем зелёным, как успешный заказ
                 holder.tvStatus.setBackgroundResource(R.drawable.bg_badge_success)
                 holder.tvStatus.setTextColor(holder.itemView.context.getColor(R.color.success))
             }
@@ -49,6 +47,12 @@ class OrderAdapter(
         }
 
         holder.itemView.setOnClickListener { onClick(order) }
+
+        // ДОБАВЛЕНО: обработка долгого нажатия
+        holder.itemView.setOnLongClickListener {
+            onLongClick(order)
+            true
+        }
     }
 
     override fun getItemCount() = orders.size

@@ -36,28 +36,39 @@ class OrdersActivity : BaseActivity() {
 
     private fun loadOrdersFromDb() {
         lifecycleScope.launch {
-            // Используем новый метод с JOIN, который сразу отдает имя клиента
             val dbOrders = withContext(Dispatchers.IO) { db.shopDao().getAllOrdersWithUserNames() }
 
             orders.clear()
             for (o in dbOrders) {
-                // Безопасно конвертируем строку из БД в наш enum
                 val statusEnum = try { OrderStatus.valueOf(o.status) } catch (e: Exception) { OrderStatus.PROCESSING }
-
-                // Передаем userName, полученный из таблицы users
-                orders.add(Order(o.id, o.userName, o.totalPrice, statusEnum, "Заказ из БД"))
+                // Передаем состав заказа (itemsDescription)
+                orders.add(Order(o.id, o.userName, o.totalPrice, statusEnum, o.itemsDescription))
             }
 
-            val adapter = OrderAdapter(orders) { showOrderDetails(it) }
+            // Создаем адаптер с обработчиками клика и долгого клика
+            val adapter = OrderAdapter(
+                orders,
+                onClick = { order -> showOrderDetails(order) },
+                onLongClick = { order -> showDeleteConfirmation(order) } // <-- ДОБАВЛЕНО
+            )
             findViewById<RecyclerView>(R.id.rvOrders).adapter = adapter
         }
     }
 
     private fun showOrderDetails(order: Order) {
+        // Добавляем вывод состава заказа
+        val message = """
+            Клиент: ${order.customerName}
+            Сумма: ${order.totalPrice} ₽
+            Статус: ${order.status.title}
+            
+            Состав заказа:
+            ${order.itemsDescription}
+        """.trimIndent()
+
         AlertDialog.Builder(this)
             .setTitle("Заказ #${order.id}")
-            // Здесь order.customerName теперь содержит реальное имя пользователя из БД
-            .setMessage("Клиент: ${order.customerName}\nСумма: ${order.totalPrice} ₽\nСтатус: ${order.status.title}")
+            .setMessage(message)
             .setPositiveButton("Завершить") { _, _ ->
                 updateStatusInDb(order.id, OrderStatus.COMPLETED)
             }
@@ -65,6 +76,38 @@ class OrdersActivity : BaseActivity() {
                 updateStatusInDb(order.id, OrderStatus.CANCELLED)
             }
             .setNeutralButton("Закрыть", null)
+            .show()
+    }
+
+    // --- НОВЫЙ МЕТОД: Подтверждение удаления ---
+    private fun showDeleteConfirmation(order: Order) {
+        AlertDialog.Builder(this)
+            .setTitle("Удалить заказ?")
+            .setMessage("Вы действительно хотите удалить заказ #${order.id} от ${order.customerName}?")
+            .setPositiveButton("Удалить") { _, _ ->
+                lifecycleScope.launch {
+                    withContext(Dispatchers.IO) {
+                        // Находим заказ в базе, чтобы удалить его по ID
+                        val orderToDelete = db.shopDao().getAllOrdersWithUserNames().find { it.id == order.id }
+                        if (orderToDelete != null) {
+                            // Создаем сущность для удаления
+                            db.shopDao().deleteOrder(
+                                OrderEntity(
+                                    id = orderToDelete.id,
+                                    userId = orderToDelete.userId,
+                                    totalPrice = orderToDelete.totalPrice,
+                                    status = orderToDelete.status,
+                                    date = orderToDelete.date
+                                    // itemsDescription можно не передавать, так как удаление идет по ID
+                                )
+                            )
+                        }
+                    }
+                    Toast.makeText(this@OrdersActivity, "Заказ удален", Toast.LENGTH_SHORT).show()
+                    loadOrdersFromDb() // Обновляем список
+                }
+            }
+            .setNegativeButton("Отмена", null)
             .show()
     }
 

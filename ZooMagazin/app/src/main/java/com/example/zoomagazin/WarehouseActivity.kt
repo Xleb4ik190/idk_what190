@@ -35,7 +35,11 @@ class WarehouseActivity : BaseActivity() {
         val rv = findViewById<RecyclerView>(R.id.rvWarehouse)
         rv.layoutManager = LinearLayoutManager(this)
 
-        adapter = WarehouseAdapter(items) { showManageItemDialog(it) }
+        // Создаем адаптер с обработчиками короткого и долгого нажатия
+        adapter = WarehouseAdapter(items,
+            onClick = { item -> showManageItemDialog(item) },
+            onLongClick = { item -> showDeleteConfirmation(item) } // ВЫЗОВ ДИАЛОГА УДАЛЕНИЯ
+        )
         rv.adapter = adapter
 
         // Обработчик нажатия на кнопку "Добавить товар"
@@ -78,8 +82,38 @@ class WarehouseActivity : BaseActivity() {
 
     private fun filterList() {
         val filtered = if (currentSearchQuery.isEmpty()) items else items.filter { it.name.contains(currentSearchQuery, ignoreCase = true) }
-        adapter = WarehouseAdapter(filtered) { showManageItemDialog(it) }
+
+        // Пересоздаем адаптер с новым отфильтрованным списком и теми же обработчиками
+        adapter = WarehouseAdapter(filtered,
+            onClick = { item -> showManageItemDialog(item) },
+            onLongClick = { item -> showDeleteConfirmation(item) }
+        )
         findViewById<RecyclerView>(R.id.rvWarehouse).adapter = adapter
+    }
+
+    // --- ДИАЛОГ УДАЛЕНИЯ ТОВАРА ---
+    private fun showDeleteConfirmation(item: WarehouseItem) {
+        AlertDialog.Builder(this)
+            .setTitle("Удалить товар?")
+            .setMessage("Вы действительно хотите удалить «${item.name}» из базы? Это действие нельзя отменить.")
+            .setPositiveButton("Удалить") { _, _ ->
+                lifecycleScope.launch {
+                    withContext(Dispatchers.IO) {
+                        // 1. Удаляем запись о количестве на складе
+                        db.shopDao().deleteWarehouseItem(item.id)
+
+                        // 2. Удаляем сам товар из базы
+                        val productEntity = db.shopDao().getAllProducts().find { it.id == item.id }
+                        if (productEntity != null) {
+                            db.shopDao().deleteProduct(productEntity)
+                        }
+                    }
+                    Toast.makeText(this@WarehouseActivity, "Товар удален", Toast.LENGTH_SHORT).show()
+                    loadDataFromDb() // Перезагружаем список
+                }
+            }
+            .setNegativeButton("Отмена", null)
+            .show()
     }
 
     // --- ДИАЛОГ ДОБАВЛЕНИЯ НОВОГО ТОВАРА ---
@@ -89,19 +123,15 @@ class WarehouseActivity : BaseActivity() {
             setPadding(48, 32, 48, 32)
         }
 
-        // Поле: Название
         val etName = EditText(this).apply { hint = "Название товара"; inputType = InputType.TYPE_CLASS_TEXT }
         container.addView(etName)
 
-        // Поле: Описание
         val etDesc = EditText(this).apply { hint = "Описание"; inputType = InputType.TYPE_CLASS_TEXT }
         container.addView(etDesc)
 
-        // Поле: Цена
         val etPrice = EditText(this).apply { hint = "Цена (₽)"; inputType = InputType.TYPE_CLASS_NUMBER }
         container.addView(etPrice)
 
-        // Поле: Количество
         val etQty = EditText(this).apply { hint = "Количество на складе"; inputType = InputType.TYPE_CLASS_NUMBER }
         container.addView(etQty)
 
@@ -131,17 +161,15 @@ class WarehouseActivity : BaseActivity() {
     private fun saveNewProduct(name: String, desc: String, price: Int, qty: Int) {
         lifecycleScope.launch {
             withContext(Dispatchers.IO) {
-                // 1. Сохраняем товар в БД и получаем его новый ID
                 val productId = db.shopDao().insertProduct(
                     ProductEntity(name = name, description = desc, price = price)
                 )
-                // 2. Сразу добавляем количество на склад для этого ID
                 db.shopDao().insertWarehouseItem(
                     WarehouseEntity(productId = productId.toInt(), quantity = qty)
                 )
             }
             Toast.makeText(this@WarehouseActivity, "Товар добавлен в БД", Toast.LENGTH_SHORT).show()
-            loadDataFromDb() // Обновляем список на экране
+            loadDataFromDb()
         }
     }
 

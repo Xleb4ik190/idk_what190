@@ -6,10 +6,10 @@ import android.view.ViewGroup
 import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
 
-class ClientAdapter(
+class UserAdapter(
     private val items: MutableList<UserEntity>,
     private val listener: OnUserClick
-) : RecyclerView.Adapter<ClientAdapter.UserViewHolder>() {
+) : RecyclerView.Adapter<UserAdapter.UserViewHolder>() {
 
     interface OnUserClick {
         fun onClick(c: UserEntity)

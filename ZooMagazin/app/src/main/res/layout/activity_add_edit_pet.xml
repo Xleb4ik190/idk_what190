@@ -22,7 +22,7 @@
             android:layout_width="40dp"
             android:layout_height="40dp"
             android:background="?attr/selectableItemBackgroundBorderless"
-            android:src="@android:drawable/ic_menu_revert"
+            android:src="@drawable/ic_arrow_back"
             android:padding="6dp"
             android:contentDescription="Назад"/>
 
@@ -48,6 +48,7 @@
             android:orientation="vertical"
             android:padding="16dp">
 
+            <!-- Кличка -->
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
@@ -60,8 +61,10 @@
                 android:hint="Барсик"
                 android:background="@drawable/bg_card"
                 android:padding="12dp"
-                android:layout_marginBottom="16dp"/>
+                android:layout_marginBottom="16dp"
+                android:textColor="@color/black"/> <!-- ДОБАВЛЕНО -->
 
+            <!-- Вид -->
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
@@ -74,8 +77,10 @@
                 android:hint="Кошка"
                 android:background="@drawable/bg_card"
                 android:padding="12dp"
-                android:layout_marginBottom="16dp"/>
+                android:layout_marginBottom="16dp"
+                android:textColor="@color/black"/> <!-- ДОБАВЛЕНО -->
 
+            <!-- Порода -->
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
@@ -88,14 +93,15 @@
                 android:hint="Британская"
                 android:background="@drawable/bg_card"
                 android:padding="12dp"
-                android:layout_marginBottom="16dp"/>
+                android:layout_marginBottom="16dp"
+                android:textColor="@color/black"/> <!-- ДОБАВЛЕНО -->
 
+            <!-- Владелец -->
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Владелец"
                 android:textColor="@color/text_muted"/>
-            <!-- Убрали focusable="false", теперь поле кликабельно -->
             <AutoCompleteTextView
                 android:id="@+id/actvOwner"
                 android:layout_width="match_parent"
@@ -104,8 +110,10 @@
                 android:background="@drawable/bg_card"
                 android:padding="12dp"
                 android:layout_marginBottom="24dp"
-                android:completionThreshold="1"/> <!-- Открывает список даже при 1 символе -->
+                android:completionThreshold="1"
+                android:textColor="@color/black"/> <!-- ДОБАВЛЕНО -->
 
+            <!-- Кнопка -->
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btnSave"
                 android:layout_width="match_parent"

@@ -19,14 +19,14 @@
             android:background="@color/primary"
             android:padding="16dp">
 
-            <TextView
+            <ImageView
                 android:id="@+id/btnBack"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="←"
-                android:textColor="@color/white"
-                android:textSize="24sp"
-                android:paddingEnd="16dp"/>
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:src="@drawable/ic_arrow_back"
+                android:padding="6dp"
+                android:contentDescription="Назад"/>
 
             <TextView
                 android:layout_width="0dp"
@@ -52,6 +52,7 @@
             android:layout_height="match_parent"
             android:paddingStart="16dp"
             android:paddingEnd="16dp"
+            android:paddingBottom="88dp"
             android:clipToPadding="false"/>
     </LinearLayout>
 

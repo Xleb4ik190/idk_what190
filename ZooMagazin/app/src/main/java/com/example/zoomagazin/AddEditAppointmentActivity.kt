@@ -1,10 +1,15 @@
 package com.example.zoomagazin
 
-import android.app.AlertDialog
+import android.content.Context
 import android.os.Bundle
 import android.view.View
+import android.view.ViewGroup
 import android.widget.*
+import androidx.lifecycle.lifecycleScope
 import com.google.android.material.button.MaterialButton
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
@@ -15,8 +20,9 @@ class AddEditAppointmentActivity : BaseActivity() {
         const val EXTRA_ID = "extra_appointment_id"
     }
 
-    private lateinit var repo: PetCareRepository
-    private var editId = -1L
+    private lateinit var db: AppDatabase
+    private var editId = -1
+    private var petsList = listOf<PetEntity>()
 
     private lateinit var spinnerPetName: Spinner
     private lateinit var spinnerService: Spinner
@@ -24,14 +30,12 @@ class AddEditAppointmentActivity : BaseActivity() {
     private lateinit var spinnerStatus: Spinner
     private lateinit var btnDelete: MaterialButton
 
-    private var petsList: List<Pet> = emptyList()
-
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_add_edit_appointment)
 
-        repo = PetCareRepository(this)
-        editId = intent.getLongExtra(EXTRA_ID, -1L)
+        db = AppDatabase.getDatabase(this)
+        editId = intent.getIntExtra(EXTRA_ID, -1)
 
         spinnerPetName = findViewById(R.id.spinnerPetName)
         spinnerService = findViewById(R.id.spinnerService)
@@ -42,21 +46,20 @@ class AddEditAppointmentActivity : BaseActivity() {
         loadPetsToSpinner()
 
         val services = arrayOf("Вакцинация", "Осмотр", "Стрижка", "УЗИ")
-        spinnerService.adapter = ArrayAdapter(this, android.R.layout.simple_spinner_dropdown_item, services)
+        // Используем нашу функцию для черного текста
+        spinnerService.adapter = createBlackTextAdapter(this, services)
 
         val statuses = arrayOf("Запланировано", "В процессе", "Завершён")
-        spinnerStatus.adapter = ArrayAdapter(this, android.R.layout.simple_spinner_dropdown_item, statuses)
+        spinnerStatus.adapter = createBlackTextAdapter(this, statuses)
 
         val tvTitle = findViewById<TextView>(R.id.tvTitle)
-        if (editId != -1L) {
+        if (editId != -1) {
             tvTitle.text = "Редактировать запись"
             btnDelete.visibility = View.VISIBLE
             loadAppointment()
         } else {
             tvTitle.text = "Новая запись"
             btnDelete.visibility = View.GONE
-
-            // АВТОЗАПОЛНЕНИЕ ДАТЫ: ставим текущую дату и время при создании новой записи
             val sdf = SimpleDateFormat("dd.MM.yyyy HH:mm", Locale.getDefault())
             etDate.setText(sdf.format(Date()))
         }
@@ -66,34 +69,64 @@ class AddEditAppointmentActivity : BaseActivity() {
         btnDelete.setOnClickListener { showDeleteConfirmation() }
     }
 
-    private fun loadPetsToSpinner() {
-        petsList = repo.getAllPets()
+    // --- ВСПОМОГАТЕЛЬНАЯ ФУНКЦИЯ ДЛЯ ЧЕРНОГО ТЕКСТА И ОТСТУПОВ ---
+    private fun createBlackTextAdapter(context: Context, items: Array<String>): ArrayAdapter<String> {
+        return object : ArrayAdapter<String>(context, android.R.layout.simple_spinner_item, items) {
+            override fun getView(position: Int, convertView: View?, parent: ViewGroup): View {
+                val view = super.getView(position, convertView, parent) as TextView
+                view.setTextColor(android.graphics.Color.BLACK)
+                // Добавляем отступы для самого поля Spinner (сверху/снизу по 12dp)
+                val density = context.resources.displayMetrics.density
+                val padding = (12 * density).toInt()
+                view.setPadding(view.paddingLeft, padding, view.paddingRight, padding)
+                return view
+            }
 
-        val petNames = if (petsList.isEmpty()) {
-            listOf("Сначала добавьте питомца!")
-        } else {
-            petsList.map { it.name }
+            override fun getDropDownView(position: Int, convertView: View?, parent: ViewGroup): View {
+                val view = super.getDropDownView(position, convertView, parent) as TextView
+                view.setTextColor(android.graphics.Color.BLACK)
+                view.setBackgroundColor(android.graphics.Color.WHITE)
+
+                // Добавляем отступы для элементов выпадающего списка (сверху/снизу по 16dp)
+                val density = context.resources.displayMetrics.density
+                val paddingVertical = (16 * density).toInt()
+                val paddingHorizontal = (12 * density).toInt()
+                view.setPadding(paddingHorizontal, paddingVertical, paddingHorizontal, paddingVertical)
+
+                return view
+            }
         }
+    }
 
-        val petAdapter = ArrayAdapter(this, android.R.layout.simple_spinner_dropdown_item, petNames)
-        spinnerPetName.adapter = petAdapter
+    private fun loadPetsToSpinner() {
+        lifecycleScope.launch {
+            petsList = withContext(Dispatchers.IO) { db.shopDao().getAllPetsList() }
+
+            val petNames = if (petsList.isEmpty()) {
+                arrayOf("Сначала добавьте питомца!")
+            } else {
+                petsList.map { it.name }.toTypedArray()
+            }
+
+            spinnerPetName.adapter = createBlackTextAdapter(this@AddEditAppointmentActivity, petNames)
+        }
     }
 
     private fun loadAppointment() {
-        val a = repo.getAppointmentById(editId) ?: return
-        etDate.setText(a.date)
+        lifecycleScope.launch {
+            val a = withContext(Dispatchers.IO) { db.shopDao().getAppointmentById(editId) } ?: return@launch
+            etDate.setText(a.date)
 
-        val petAdapter = spinnerPetName.adapter as ArrayAdapter<String>
-        val petPos = petAdapter.getPosition(a.petName)
-        if (petPos >= 0) {
-            spinnerPetName.setSelection(petPos)
+            val petAdapter = spinnerPetName.adapter as ArrayAdapter<String>
+            val petPos = petAdapter.getPosition(a.petName)
+            if (petPos >= 0) spinnerPetName.setSelection(petPos)
+
+            val servicesAdapter = spinnerService.adapter as ArrayAdapter<String>
+            spinnerService.setSelection(servicesAdapter.getPosition(a.service))
+
+            val statusAdapter = spinnerStatus.adapter as ArrayAdapter<String>
+            spinnerStatus.setSelection(statusAdapter.getPosition(a.status))
         }
-
-        val servicesAdapter = spinnerService.adapter as ArrayAdapter<String>
-        spinnerService.setSelection(servicesAdapter.getPosition(a.service))
-
-        val statusAdapter = spinnerStatus.adapter as ArrayAdapter<String>
-        spinnerStatus.setSelection(statusAdapter.getPosition(a.status))
     }
 
     private fun save() {
@@ -107,33 +140,40 @@ class AddEditAppointmentActivity : BaseActivity() {
         var date = etDate.text.toString().trim()
         val status = spinnerStatus.selectedItem.toString()
 
-        // Если по какой-то причине поле пустое, подставляем текущую дату
         if (date.isEmpty()) {
             val sdf = SimpleDateFormat("dd.MM.yyyy HH:mm", Locale.getDefault())
             date = sdf.format(Date())
-            etDate.setText(date)
         }
 
-        val a = Appointment(editId, petName, service, date, status)
+        val appointment = AppointmentEntity(
+            id = if (editId == -1) 0 else editId,
+            petName = petName,
+            service = service,
+            date = date,
+            status = status
+        )
 
-        if (editId == -1L) {
-            repo.insertAppointment(a)
-            Toast.makeText(this, "Запись добавлена", Toast.LENGTH_SHORT).show()
-        } else {
-            repo.updateAppointment(a)
-            Toast.makeText(this, "Запись обновлена", Toast.LENGTH_SHORT).show()
+        lifecycleScope.launch {
+            withContext(Dispatchers.IO) {
+                if (editId == -1) db.shopDao().insertAppointment(appointment)
+                else db.shopDao().updateAppointment(appointment)
+            }
+            Toast.makeText(this@AddEditAppointmentActivity, "Запись сохранена", Toast.LENGTH_SHORT).show()
+            finish()
         }
-        finish()
     }
 
     private fun showDeleteConfirmation() {
-        AlertDialog.Builder(this)
+        android.app.AlertDialog.Builder(this)
             .setTitle("Удалить запись?")
             .setMessage("Это действие нельзя отменить.")
             .setPositiveButton("Удалить") { _, _ ->
-                repo.deleteAppointment(editId)
-                Toast.makeText(this, "Запись удалена", Toast.LENGTH_SHORT).show()
-                finish()
+                lifecycleScope.launch {
+                    val a = withContext(Dispatchers.IO) { db.shopDao().getAppointmentById(editId) }
+                    if (a != null) withContext(Dispatchers.IO) { db.shopDao().deleteAppointment(a) }
+                    Toast.makeText(this@AddEditAppointmentActivity, "Запись удалена", Toast.LENGTH_SHORT).show()
+                    finish()
+                }
             }
             .setNegativeButton("Отмена", null)
             .show()

@@ -41,22 +41,18 @@ class AddEditPetActivity : BaseActivity() {
         val actvOwner = findViewById<AutoCompleteTextView>(R.id.actvOwner)
         val btnSave = findViewById<com.google.android.material.button.MaterialButton>(R.id.btnSave)
 
-        // Загружаем клиентов из БД и настраиваем выпадающий список
         loadUsers(actvOwner)
 
-        // При выборе клиента в списке — запоминаем его ID из БД
         actvOwner.setOnItemClickListener { _, _, position, _ ->
             if (position < usersList.size) {
                 selectedUserId = usersList[position].id
             }
         }
 
-        // Клик по полю открывает список
         actvOwner.setOnClickListener {
             actvOwner.showDropDown()
         }
 
-        // Если редактируем — заполняем поля
         if (petId != -1) {
             loadPetData(petId, etName, etSpecies, etBreed, actvOwner)
         }
@@ -65,13 +61,42 @@ class AddEditPetActivity : BaseActivity() {
             val name = etName.text.toString().trim()
             val species = etSpecies.text.toString().trim()
             val breed = etBreed.text.toString().trim()
+            val ownerInput = actvOwner.text.toString().trim()
 
-            if (name.isEmpty() || species.isEmpty() || selectedUserId == -1) {
-                Toast.makeText(this, "Заполните все поля и выберите владельца", Toast.LENGTH_SHORT).show()
+            if (name.isEmpty() || species.isEmpty() || ownerInput.isEmpty()) {
+                Toast.makeText(this, "Заполните все поля", Toast.LENGTH_SHORT).show()
                 return@setOnClickListener
             }
 
-            savePet(name, species, breed, selectedUserId)
+            // Если владелец выбран из списка — сохраняем сразу
+            if (selectedUserId != -1) {
+                savePet(name, species, breed, selectedUserId)
+            } else {
+                // Если имя введено вручную — ищем клиента в БД или создаем нового
+                lifecycleScope.launch {
+                    val existingUser = withContext(Dispatchers.IO) {
+                        db.shopDao().getAllUsers().find { it.fullName.equals(ownerInput, ignoreCase = true) }
+                    }
+
+                    if (existingUser != null) {
+                        savePet(name, species, breed, existingUser.id)
+                    } else {
+                        // Создаем нового пользователя на основе введенного текста
+                        withContext(Dispatchers.IO) {
+                            val parts = ownerInput.split(" ")
+                            val newUserId = db.shopDao().insertUser(
+                                UserEntity(
+                                    lastName = parts.getOrElse(0) { "" },
+                                    firstName = parts.getOrElse(1) { "Клиент" },
+                                    phone = ""
+                                )
+                            )
+                            // Сохраняем питомца с новым ID (вызываем внутри этого же скоупа для простоты)
+                            savePet(name, species, breed, newUserId.toInt())
+                        }
+                    }
+                }
+            }
         }
     }
 
@@ -79,23 +104,19 @@ class AddEditPetActivity : BaseActivity() {
         lifecycleScope.launch {
             var dbUsers = withContext(Dispatchers.IO) { db.shopDao().getAllUsers() }
 
-            // Если в базе нет клиентов — создаем одного для теста
             if (dbUsers.isEmpty()) {
                 withContext(Dispatchers.IO) {
-                    db.shopDao().insertUser(UserEntity(name = "Иванов И.И.", phone = "+79990000000"))
+                    db.shopDao().insertUser(
+                        UserEntity(firstName = "Иван", lastName = "Иванов", phone = "+79990000000")
+                    )
                 }
                 dbUsers = withContext(Dispatchers.IO) { db.shopDao().getAllUsers() }
             }
             usersList = dbUsers
 
-            // Берем ТОЛЬКО имена из базы данных
-            val userNames = usersList.map { it.name }
-
-            // Создаем адаптер и подключаем к полю
+            val userNames = usersList.map { it.fullName }
             val adapter = ArrayAdapter(this@AddEditPetActivity, android.R.layout.simple_dropdown_item_1line, userNames)
             actvOwner.setAdapter(adapter)
-
-            // ВАЖНО: чтобы список открывался при клике, даже если поле пустое
             actvOwner.threshold = 0
         }
     }
@@ -106,11 +127,10 @@ class AddEditPetActivity : BaseActivity() {
             if (pet != null) {
                 etName.setText(pet.name)
                 etSpecies.setText(pet.species)
-                etBreed.setText(pet.breed)
+                etBreed.setText(pet.breed ?: "")
 
                 selectedUserId = pet.ownerId
-                // Находим имя владельца в загруженном списке и ставим в поле
-                val ownerName = usersList.find { it.id == pet.ownerId }?.name ?: ""
+                val ownerName = usersList.find { it.id == pet.ownerId }?.fullName ?: ""
                 actvOwner.setText(ownerName, false)
             }
         }
@@ -121,11 +141,11 @@ class AddEditPetActivity : BaseActivity() {
             withContext(Dispatchers.IO) {
                 if (petId == -1) {
                     db.shopDao().insertPet(
-                        PetEntity(name = name, species = species, breed = breed, ownerId = ownerId)
+                        PetEntity(name = name, species = species, breed = breed.ifEmpty { null }, ownerId = ownerId)
                     )
                 } else {
                     db.shopDao().updatePet(
-                        PetEntity(id = petId, name = name, species = species, breed = breed, ownerId = ownerId)
+                        PetEntity(id = petId, name = name, species = species, breed = breed.ifEmpty { null }, ownerId = ownerId)
                     )
                 }
             }
