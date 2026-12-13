@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_page">#F7F4FA</color>       <!-- фон страницы -->
+    <color name="accent">#3F51B5</color>        <!-- основной акцент (синий) -->
+    <color name="accent_soft">#00BCD4</color>   <!-- вторичный акцент (бирюза) -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="stroke">#D6D0E0</color>        <!-- тонкая рамка -->
+    <color name="danger">#E53935</color>
+    <color name="amount_color">#3F51B5</color>  <!-- цвет суммы (если используется) -->
+</resources>

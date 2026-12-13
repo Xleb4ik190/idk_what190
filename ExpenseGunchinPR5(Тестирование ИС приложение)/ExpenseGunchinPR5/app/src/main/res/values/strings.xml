@@ -1,0 +1,60 @@
+<resources>
+    <string name="app_name">ExpenseGunchinPR5</string>
+
+    <string name="app_title">Учёт расходов</string>
+    <string name="total_initial">Итого: 0.00 ₽</string>
+    <string name="total_format">Итого: %1$.2f ₽</string>
+    <string name="fab_add">Добавить расход</string>
+    <string name="delete_title">Удалить запись?</string>
+    <string name="delete_message">%1$s — %2$s</string>
+    <string name="delete_positive">Удалить</string>
+    <string name="delete_negative">Отмена</string>
+    <string name="msg_deleted">Удалено</string>
+
+    <string name="title_new">Новый расход</string>
+    <string name="title_edit">Редактирование</string>
+
+    <string name="label_category">Категория</string>
+    <string name="label_amount">Сумма</string>
+    <string name="label_date">Дата</string>
+    <string name="label_comment">Комментарий</string>
+
+    <string name="hint_amount">0.00</string>
+    <string name="hint_date">YYYY-MM-DD</string>
+    <string name="hint_comment">Необязательно</string>
+
+    <string name="btn_save">Сохранить</string>
+    <string name="btn_cancel">Отмена</string>
+    <string name="btn_delete">Удалить запись</string>
+
+    <string name="err_amount_empty">Введите сумму</string>
+    <string name="err_amount_invalid">Некорректная сумма</string>
+    <string name="err_amount_positive">Сумма должна быть больше 0</string>
+    <string name="err_date_empty">Укажите дату</string>
+    <string name="err_comment_too_long">Комментарий слишком длинный</string>
+    <string name="msg_added">Добавлено</string>
+    <string name="msg_updated">Обновлено</string>
+    <string name="msg_save_failed">Не удалось сохранить запись</string>
+    <string name="msg_delete_confirm">Вы действительно хотите удалить этот расход?</string>
+    <string name="msg_deleted_record">Запись удалена</string>
+    <string name="amount_format">%1$.2f ₽</string>
+
+    <string-array name="categories">
+        <item>Еда</item>
+        <item>Транспорт</item>
+        <item>Развлечения</item>
+        <item>Жильё</item>
+        <item>Здоровье</item>
+        <item>Одежда</item>
+        <item>Прочее</item>
+    </string-array>
+    <string name="hint_category">Категория</string>
+
+    <string name="err_date_invalid">Некорректная дата</string>
+
+    <string name="exit_title">Выйти без сохранения?</string>
+    <string name="exit_message">Введённые данные будут потеряны.</string>
+    <string name="exit_positive">Выйти</string>
+    <string name="exit_negative">Отмена</string>
+    <string name="title_total">Итого</string>
+</resources>
