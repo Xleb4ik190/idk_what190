@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "\\\\collegeserver\\\u0443\u0447\u0435\u0431\u043D\u044B\u0435 \u043A\u0430\u0431\u0438\u043D\u0435\u0442\u044B\\\u041A\u0430\u0431\u0438\u043D\u0435\u0442 36\\2026-2027\\\u0418\u0421-34\u043A \u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430 \u043A\u043E\u0434\u0430\\\u041F\u0440_13\\\u0420\u0430\u0431\u043E\u0442\u044B\\\u0413\u0443\u043D\u044C\u043A\u0438\u043D \u041F\u042013\\ToDoApiGunchin\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{69B9E399-D336-4184-AC70-73358ED17563}|ToDoApiGunchin\\ToDoApiGunchin.csproj|\\\\collegeserver\\\u0443\u0447\u0435\u0431\u043D\u044B\u0435 \u043A\u0430\u0431\u0438\u043D\u0435\u0442\u044B\\\u043A\u0430\u0431\u0438\u043D\u0435\u0442 36\\2026-2027\\\u0438\u0441-34\u043A \u0440\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430 \u043A\u043E\u0434\u0430\\\u043F\u0440_13\\\u0440\u0430\u0431\u043E\u0442\u044B\\\u0433\u0443\u043D\u044C\u043A\u0438\u043D \u043F\u044013\\todoapigunchin\\todoapigunchin\\migrations\\20261009042640_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69B9E399-D336-4184-AC70-73358ED17563}|ToDoApiGunchin\\ToDoApiGunchin.csproj|\\\\collegeserver\\\u0443\u0447\u0435\u0431\u043D\u044B\u0435 \u043A\u0430\u0431\u0438\u043D\u0435\u0442\u044B\\\u043A\u0430\u0431\u0438\u043D\u0435\u0442 36\\2026-2027\\\u0438\u0441-34\u043A \u0440\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430 \u043A\u043E\u0434\u0430\\\u043F\u0440_13\\\u0440\u0430\u0431\u043E\u0442\u044B\\\u0433\u0443\u043D\u044C\u043A\u0438\u043D \u043F\u044013\\todoapigunchin\\todoapigunchin\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69B9E399-D336-4184-AC70-73358ED17563}|ToDoApiGunchin\\ToDoApiGunchin.csproj|\\\\collegeserver\\\u0443\u0447\u0435\u0431\u043D\u044B\u0435 \u043A\u0430\u0431\u0438\u043D\u0435\u0442\u044B\\\u043A\u0430\u0431\u0438\u043D\u0435\u0442 36\\2026-2027\\\u0438\u0441-34\u043A \u0440\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430 \u043A\u043E\u0434\u0430\\\u043F\u0440_13\\\u0440\u0430\u0431\u043E\u0442\u044B\\\u0433\u0443\u043D\u044C\u043A\u0438\u043D \u043F\u044013\\todoapigunchin\\todoapigunchin\\controllers\\todoitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69B9E399-D336-4184-AC70-73358ED17563}|ToDoApiGunchin\\ToDoApiGunchin.csproj|\\\\collegeserver\\\u0443\u0447\u0435\u0431\u043D\u044B\u0435 \u043A\u0430\u0431\u0438\u043D\u0435\u0442\u044B\\\u043A\u0430\u0431\u0438\u043D\u0435\u0442 36\\2026-2027\\\u0438\u0441-34\u043A \u0440\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430 \u043A\u043E\u0434\u0430\\\u043F\u0440_13\\\u0440\u0430\u0431\u043E\u0442\u044B\\\u0433\u0443\u043D\u044C\u043A\u0438\u043D \u043F\u044013\\todoapigunchin\\todoapigunchin\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20261009042640_InitialCreate.cs",
+              "DocumentMoniker": "\\\\collegeserver\\\u0443\u0447\u0435\u0431\u043D\u044B\u0435 \u043A\u0430\u0431\u0438\u043D\u0435\u0442\u044B\\\u041A\u0430\u0431\u0438\u043D\u0435\u0442 36\\2026-2027\\\u0418\u0421-34\u043A \u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430 \u043A\u043E\u0434\u0430\\\u041F\u0440_13\\\u0420\u0430\u0431\u043E\u0442\u044B\\\u0413\u0443\u043D\u044C\u043A\u0438\u043D \u041F\u042013\\ToDoApiGunchin\\ToDoApiGunchin\\Migrations\\20261009042640_InitialCreate.cs",
+              "RelativeDocumentMoniker": "ToDoApiGunchin\\Migrations\\20261009042640_InitialCreate.cs",
+              "ToolTip": "\\\\collegeserver\\\u0443\u0447\u0435\u0431\u043D\u044B\u0435 \u043A\u0430\u0431\u0438\u043D\u0435\u0442\u044B\\\u041A\u0430\u0431\u0438\u043D\u0435\u0442 36\\2026-2027\\\u0418\u0421-34\u043A \u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430 \u043A\u043E\u0434\u0430\\\u041F\u0440_13\\\u0420\u0430\u0431\u043E\u0442\u044B\\\u0413\u0443\u043D\u044C\u043A\u0438\u043D \u041F\u042013\\ToDoApiGunchin\\ToDoApiGunchin\\Migrations\\20261009042640_InitialCreate.cs",
+              "RelativeToolTip": "ToDoApiGunchin\\Migrations\\20261009042640_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-09T04:26:40.697Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "\\\\collegeserver\\\u0443\u0447\u0435\u0431\u043D\u044B\u0435 \u043A\u0430\u0431\u0438\u043D\u0435\u0442\u044B\\\u041A\u0430\u0431\u0438\u043D\u0435\u0442 36\\2026-2027\\\u0418\u0421-34\u043A \u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430 \u043A\u043E\u0434\u0430\\\u041F\u0440_13\\\u0420\u0430\u0431\u043E\u0442\u044B\\\u0413\u0443\u043D\u044C\u043A\u0438\u043D \u041F\u042013\\ToDoApiGunchin\\ToDoApiGunchin\\Program.cs",
+              "RelativeDocumentMoniker": "ToDoApiGunchin\\Program.cs",
+              "ToolTip": "\\\\collegeserver\\\u0443\u0447\u0435\u0431\u043D\u044B\u0435 \u043A\u0430\u0431\u0438\u043D\u0435\u0442\u044B\\\u041A\u0430\u0431\u0438\u043D\u0435\u0442 36\\2026-2027\\\u0418\u0421-34\u043A \u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430 \u043A\u043E\u0434\u0430\\\u041F\u0440_13\\\u0420\u0430\u0431\u043E\u0442\u044B\\\u0413\u0443\u043D\u044C\u043A\u0438\u043D \u041F\u042013\\ToDoApiGunchin\\ToDoApiGunchin\\Program.cs",
+              "RelativeToolTip": "ToDoApiGunchin\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-09T04:26:02.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "\\\\collegeserver\\\u0443\u0447\u0435\u0431\u043D\u044B\u0435 \u043A\u0430\u0431\u0438\u043D\u0435\u0442\u044B\\\u041A\u0430\u0431\u0438\u043D\u0435\u0442 36\\2026-2027\\\u0418\u0421-34\u043A \u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430 \u043A\u043E\u0434\u0430\\\u041F\u0440_13\\\u0420\u0430\u0431\u043E\u0442\u044B\\\u0413\u0443\u043D\u044C\u043A\u0438\u043D \u041F\u042013\\ToDoApiGunchin\\ToDoApiGunchin\\appsettings.json",
+              "RelativeDocumentMoniker": "ToDoApiGunchin\\appsettings.json",
+              "ToolTip": "\\\\collegeserver\\\u0443\u0447\u0435\u0431\u043D\u044B\u0435 \u043A\u0430\u0431\u0438\u043D\u0435\u0442\u044B\\\u041A\u0430\u0431\u0438\u043D\u0435\u0442 36\\2026-2027\\\u0418\u0421-34\u043A \u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430 \u043A\u043E\u0434\u0430\\\u041F\u0440_13\\\u0420\u0430\u0431\u043E\u0442\u044B\\\u0413\u0443\u043D\u044C\u043A\u0438\u043D \u041F\u042013\\ToDoApiGunchin\\ToDoApiGunchin\\appsettings.json",
+              "RelativeToolTip": "ToDoApiGunchin\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-10-09T04:25:36.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ToDoItemsController.cs",
+              "DocumentMoniker": "\\\\collegeserver\\\u0443\u0447\u0435\u0431\u043D\u044B\u0435 \u043A\u0430\u0431\u0438\u043D\u0435\u0442\u044B\\\u041A\u0430\u0431\u0438\u043D\u0435\u0442 36\\2026-2027\\\u0418\u0421-34\u043A \u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430 \u043A\u043E\u0434\u0430\\\u041F\u0440_13\\\u0420\u0430\u0431\u043E\u0442\u044B\\\u0413\u0443\u043D\u044C\u043A\u0438\u043D \u041F\u042013\\ToDoApiGunchin\\ToDoApiGunchin\\Controllers\\ToDoItemsController.cs",
+              "RelativeDocumentMoniker": "ToDoApiGunchin\\Controllers\\ToDoItemsController.cs",
+              "ToolTip": "\\\\collegeserver\\\u0443\u0447\u0435\u0431\u043D\u044B\u0435 \u043A\u0430\u0431\u0438\u043D\u0435\u0442\u044B\\\u041A\u0430\u0431\u0438\u043D\u0435\u0442 36\\2026-2027\\\u0418\u0421-34\u043A \u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430 \u043A\u043E\u0434\u0430\\\u041F\u0440_13\\\u0420\u0430\u0431\u043E\u0442\u044B\\\u0413\u0443\u043D\u044C\u043A\u0438\u043D \u041F\u042013\\ToDoApiGunchin\\ToDoApiGunchin\\Controllers\\ToDoItemsController.cs",
+              "RelativeToolTip": "ToDoApiGunchin\\Controllers\\ToDoItemsController.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAowEsAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-09T03:55:04.118Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

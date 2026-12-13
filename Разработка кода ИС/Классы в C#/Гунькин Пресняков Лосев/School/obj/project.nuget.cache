@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "BGJaaXjnjR8=",
+  "success": true,
+  "projectFilePath": "E:\\3 курс\\Разработка кода ИС\\Классы в C#\\Гунькин Пресняков Лосев\\School\\School.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Xleb4ik190\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.10\\microsoft.aspnetcore.openapi.9.0.10.nupkg.sha512",
+    "C:\\Users\\Xleb4ik190\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512",
+    "C:\\Users\\Xleb4ik190\\.nuget\\packages\\scalar.aspnetcore\\2.17.2\\scalar.aspnetcore.2.17.2.nupkg.sha512"
+  ],
+  "logs": []
+}

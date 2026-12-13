@@ -1,0 +1,5 @@
+2026-11-17 10:45:20.773 +03:00 [INF] Now listening on: http://localhost:5063
+2026-11-17 10:45:20.820 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-11-17 10:45:20.833 +03:00 [INF] Hosting environment: Development
+2026-11-17 10:45:20.833 +03:00 [INF] Content root path: D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG
+2026-11-17 10:45:21.084 +03:00 [WRN] Failed to determine the https port for redirect.

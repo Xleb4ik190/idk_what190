@@ -1,0 +1,6 @@
+@ZooMagazinVS_HostAddress = http://localhost:5225
+
+GET {{ZooMagazinVS_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,417 @@
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\LibraryApiG.csproj.AssemblyReference.cache
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\LibraryApiG.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\LibraryApiG.AssemblyInfoInputs.cache
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\LibraryApiG.AssemblyInfo.cs
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\LibraryApiG.csproj.CoreCompileInputs.cache
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\LibraryApiG.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\LibraryApiG.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\appsettings.json
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\LibraryApiG.staticwebassets.endpoints.json
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\LibraryApiG.exe
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\LibraryApiG.deps.json
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\LibraryApiG.runtimeconfig.json
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\LibraryApiG.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\LibraryApiG.pdb
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Humanizer.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Npgsql.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\scopedcss\bundle\LibraryApiG.styles.css
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\LibraryA.9F184546.Up2Date
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\LibraryApiG.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\refint\LibraryApiG.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\LibraryApiG.pdb
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\LibraryApiG.genruntimeconfig.cache
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\ref\LibraryApiG.dll
+C:\Users\Глеб Гунькин\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Scalar.AspNetCore.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\appsettings.json
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\LibraryApiG.staticwebassets.endpoints.json
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\LibraryApiG.exe
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\LibraryApiG.deps.json
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\LibraryApiG.runtimeconfig.json
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\LibraryApiG.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\LibraryApiG.pdb
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Humanizer.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.Extensions.Configuration.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Npgsql.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Scalar.AspNetCore.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Serilog.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Serilog.AspNetCore.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Serilog.Extensions.Hosting.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Serilog.Extensions.Logging.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Serilog.Formatting.Compact.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Serilog.Settings.Configuration.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Serilog.Sinks.Console.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Serilog.Sinks.Debug.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Serilog.Sinks.File.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\System.IO.Pipelines.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\System.Text.Encodings.Web.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\System.Text.Json.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\runtimes\win\lib\net9.0\System.Text.Encodings.Web.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\LibraryApiG.csproj.AssemblyReference.cache
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\LibraryApiG.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\LibraryApiG.AssemblyInfoInputs.cache
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\LibraryApiG.AssemblyInfo.cs
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\LibraryApiG.csproj.CoreCompileInputs.cache
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\LibraryApiG.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\LibraryApiG.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\scopedcss\bundle\LibraryApiG.styles.css
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\LibraryA.9F184546.Up2Date
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\LibraryApiG.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\refint\LibraryApiG.dll
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\LibraryApiG.pdb
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\LibraryApiG.genruntimeconfig.cache
+C:\Users\студент36\Desktop\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\ref\LibraryApiG.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\appsettings.Development.json
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\LibraryApiG.staticwebassets.endpoints.json
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\appsettings.json
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\LibraryApiG.exe
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\LibraryApiG.deps.json
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\LibraryApiG.runtimeconfig.json
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\LibraryApiG.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\LibraryApiG.pdb
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Humanizer.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.Extensions.Configuration.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Binder.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.Extensions.Hosting.Abstractions.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Microsoft.OpenApi.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Mono.TextTemplating.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Npgsql.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Scalar.AspNetCore.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Serilog.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Serilog.AspNetCore.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Serilog.Extensions.Hosting.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Serilog.Extensions.Logging.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Serilog.Formatting.Compact.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Serilog.Settings.Configuration.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Serilog.Sinks.Console.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Serilog.Sinks.Debug.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\Serilog.Sinks.File.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\System.CodeDom.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\System.Composition.Convention.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\System.Composition.Hosting.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\System.Composition.Runtime.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\System.Composition.TypedParts.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\System.Diagnostics.DiagnosticSource.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\System.IO.Pipelines.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\System.Text.Encodings.Web.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\System.Text.Json.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\bin\Debug\net9.0\runtimes\win\lib\net9.0\System.Text.Encodings.Web.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\LibraryApiG.csproj.AssemblyReference.cache
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\LibraryApiG.GeneratedMSBuildEditorConfig.editorconfig
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\LibraryApiG.AssemblyInfoInputs.cache
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\LibraryApiG.AssemblyInfo.cs
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\LibraryApiG.csproj.CoreCompileInputs.cache
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\LibraryApiG.MvcApplicationPartsAssemblyInfo.cs
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\LibraryApiG.MvcApplicationPartsAssemblyInfo.cache
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\scopedcss\bundle\LibraryApiG.styles.css
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\staticwebassets.build.json
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\staticwebassets.development.json
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\LibraryA.9F184546.Up2Date
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\LibraryApiG.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\refint\LibraryApiG.dll
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\LibraryApiG.pdb
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\LibraryApiG.genruntimeconfig.cache
+D:\3 курс\Разработка кода ИС\ГунькинБиблиотека\LibraryApiG\obj\Debug\net9.0\ref\LibraryApiG.dll

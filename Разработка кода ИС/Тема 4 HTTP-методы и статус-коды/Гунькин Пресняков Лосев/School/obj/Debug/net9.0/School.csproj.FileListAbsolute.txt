@@ -1,0 +1,66 @@
+C:\Users\студент36\Desktop\Schoool\School\obj\Debug\net9.0\School.csproj.AssemblyReference.cache
+C:\Users\студент36\Desktop\Schoool\School\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\студент36\Desktop\Schoool\School\obj\Debug\net9.0\School.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\студент36\Desktop\Schoool\School\obj\Debug\net9.0\School.AssemblyInfoInputs.cache
+C:\Users\студент36\Desktop\Schoool\School\obj\Debug\net9.0\School.AssemblyInfo.cs
+C:\Users\студент36\Desktop\Schoool\School\obj\Debug\net9.0\School.csproj.CoreCompileInputs.cache
+C:\Users\студент36\Desktop\Schoool\School\obj\Debug\net9.0\School.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\студент36\Desktop\Schoool\School\obj\Debug\net9.0\School.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\студент36\Desktop\Schoool\School\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\студент36\Desktop\Schoool\School\bin\Debug\net9.0\appsettings.json
+C:\Users\студент36\Desktop\Schoool\School\bin\Debug\net9.0\School.staticwebassets.endpoints.json
+C:\Users\студент36\Desktop\Schoool\School\bin\Debug\net9.0\School.exe
+C:\Users\студент36\Desktop\Schoool\School\bin\Debug\net9.0\School.deps.json
+C:\Users\студент36\Desktop\Schoool\School\bin\Debug\net9.0\School.runtimeconfig.json
+C:\Users\студент36\Desktop\Schoool\School\bin\Debug\net9.0\School.dll
+C:\Users\студент36\Desktop\Schoool\School\bin\Debug\net9.0\School.pdb
+C:\Users\студент36\Desktop\Schoool\School\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\студент36\Desktop\Schoool\School\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\Users\студент36\Desktop\Schoool\School\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\студент36\Desktop\Schoool\School\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\студент36\Desktop\Schoool\School\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\студент36\Desktop\Schoool\School\obj\Debug\net9.0\scopedcss\bundle\School.styles.css
+C:\Users\студент36\Desktop\Schoool\School\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\студент36\Desktop\Schoool\School\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\студент36\Desktop\Schoool\School\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\студент36\Desktop\Schoool\School\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\студент36\Desktop\Schoool\School\obj\Debug\net9.0\School.csproj.Up2Date
+C:\Users\студент36\Desktop\Schoool\School\obj\Debug\net9.0\School.dll
+C:\Users\студент36\Desktop\Schoool\School\obj\Debug\net9.0\refint\School.dll
+C:\Users\студент36\Desktop\Schoool\School\obj\Debug\net9.0\School.pdb
+C:\Users\студент36\Desktop\Schoool\School\obj\Debug\net9.0\School.genruntimeconfig.cache
+C:\Users\студент36\Desktop\Schoool\School\obj\Debug\net9.0\ref\School.dll
+C:\Users\студент36\Desktop\Schoool\School\bin\Debug\net9.0\Scalar.AspNetCore.dll
+\\collegeserver\учебные кабинеты\Кабинет 36\2026-2027\ИС-34к Разработка кода\Классы в C#\Работы\Гунькин Пресняков Лосев\School\bin\Debug\net9.0\appsettings.Development.json
+\\collegeserver\учебные кабинеты\Кабинет 36\2026-2027\ИС-34к Разработка кода\Классы в C#\Работы\Гунькин Пресняков Лосев\School\bin\Debug\net9.0\appsettings.json
+\\collegeserver\учебные кабинеты\Кабинет 36\2026-2027\ИС-34к Разработка кода\Классы в C#\Работы\Гунькин Пресняков Лосев\School\bin\Debug\net9.0\School.staticwebassets.endpoints.json
+\\collegeserver\учебные кабинеты\Кабинет 36\2026-2027\ИС-34к Разработка кода\Классы в C#\Работы\Гунькин Пресняков Лосев\School\bin\Debug\net9.0\School.exe
+\\collegeserver\учебные кабинеты\Кабинет 36\2026-2027\ИС-34к Разработка кода\Классы в C#\Работы\Гунькин Пресняков Лосев\School\bin\Debug\net9.0\School.deps.json
+\\collegeserver\учебные кабинеты\Кабинет 36\2026-2027\ИС-34к Разработка кода\Классы в C#\Работы\Гунькин Пресняков Лосев\School\bin\Debug\net9.0\School.runtimeconfig.json
+\\collegeserver\учебные кабинеты\Кабинет 36\2026-2027\ИС-34к Разработка кода\Классы в C#\Работы\Гунькин Пресняков Лосев\School\bin\Debug\net9.0\School.dll
+\\collegeserver\учебные кабинеты\Кабинет 36\2026-2027\ИС-34к Разработка кода\Классы в C#\Работы\Гунькин Пресняков Лосев\School\bin\Debug\net9.0\School.pdb
+\\collegeserver\учебные кабинеты\Кабинет 36\2026-2027\ИС-34к Разработка кода\Классы в C#\Работы\Гунькин Пресняков Лосев\School\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+\\collegeserver\учебные кабинеты\Кабинет 36\2026-2027\ИС-34к Разработка кода\Классы в C#\Работы\Гунькин Пресняков Лосев\School\bin\Debug\net9.0\Microsoft.OpenApi.dll
+\\collegeserver\учебные кабинеты\Кабинет 36\2026-2027\ИС-34к Разработка кода\Классы в C#\Работы\Гунькин Пресняков Лосев\School\bin\Debug\net9.0\Scalar.AspNetCore.dll
+\\collegeserver\учебные кабинеты\Кабинет 36\2026-2027\ИС-34к Разработка кода\Классы в C#\Работы\Гунькин Пресняков Лосев\School\obj\Debug\net9.0\School.csproj.AssemblyReference.cache
+\\collegeserver\учебные кабинеты\Кабинет 36\2026-2027\ИС-34к Разработка кода\Классы в C#\Работы\Гунькин Пресняков Лосев\School\obj\Debug\net9.0\rpswa.dswa.cache.json
+\\collegeserver\учебные кабинеты\Кабинет 36\2026-2027\ИС-34к Разработка кода\Классы в C#\Работы\Гунькин Пресняков Лосев\School\obj\Debug\net9.0\School.GeneratedMSBuildEditorConfig.editorconfig
+\\collegeserver\учебные кабинеты\Кабинет 36\2026-2027\ИС-34к Разработка кода\Классы в C#\Работы\Гунькин Пресняков Лосев\School\obj\Debug\net9.0\School.AssemblyInfoInputs.cache
+\\collegeserver\учебные кабинеты\Кабинет 36\2026-2027\ИС-34к Разработка кода\Классы в C#\Работы\Гунькин Пресняков Лосев\School\obj\Debug\net9.0\School.AssemblyInfo.cs
+\\collegeserver\учебные кабинеты\Кабинет 36\2026-2027\ИС-34к Разработка кода\Классы в C#\Работы\Гунькин Пресняков Лосев\School\obj\Debug\net9.0\School.csproj.CoreCompileInputs.cache
+\\collegeserver\учебные кабинеты\Кабинет 36\2026-2027\ИС-34к Разработка кода\Классы в C#\Работы\Гунькин Пресняков Лосев\School\obj\Debug\net9.0\School.MvcApplicationPartsAssemblyInfo.cs
+\\collegeserver\учебные кабинеты\Кабинет 36\2026-2027\ИС-34к Разработка кода\Классы в C#\Работы\Гунькин Пресняков Лосев\School\obj\Debug\net9.0\School.MvcApplicationPartsAssemblyInfo.cache
+\\collegeserver\учебные кабинеты\Кабинет 36\2026-2027\ИС-34к Разработка кода\Классы в C#\Работы\Гунькин Пресняков Лосев\School\obj\Debug\net9.0\rjimswa.dswa.cache.json
+\\collegeserver\учебные кабинеты\Кабинет 36\2026-2027\ИС-34к Разработка кода\Классы в C#\Работы\Гунькин Пресняков Лосев\School\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+\\collegeserver\учебные кабинеты\Кабинет 36\2026-2027\ИС-34к Разработка кода\Классы в C#\Работы\Гунькин Пресняков Лосев\School\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+\\collegeserver\учебные кабинеты\Кабинет 36\2026-2027\ИС-34к Разработка кода\Классы в C#\Работы\Гунькин Пресняков Лосев\School\obj\Debug\net9.0\scopedcss\bundle\School.styles.css
+\\collegeserver\учебные кабинеты\Кабинет 36\2026-2027\ИС-34к Разработка кода\Классы в C#\Работы\Гунькин Пресняков Лосев\School\obj\Debug\net9.0\staticwebassets.build.json
+\\collegeserver\учебные кабинеты\Кабинет 36\2026-2027\ИС-34к Разработка кода\Классы в C#\Работы\Гунькин Пресняков Лосев\School\obj\Debug\net9.0\staticwebassets.build.json.cache
+\\collegeserver\учебные кабинеты\Кабинет 36\2026-2027\ИС-34к Разработка кода\Классы в C#\Работы\Гунькин Пресняков Лосев\School\obj\Debug\net9.0\staticwebassets.development.json
+\\collegeserver\учебные кабинеты\Кабинет 36\2026-2027\ИС-34к Разработка кода\Классы в C#\Работы\Гунькин Пресняков Лосев\School\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+\\collegeserver\учебные кабинеты\Кабинет 36\2026-2027\ИС-34к Разработка кода\Классы в C#\Работы\Гунькин Пресняков Лосев\School\obj\Debug\net9.0\School.csproj.Up2Date
+\\collegeserver\учебные кабинеты\Кабинет 36\2026-2027\ИС-34к Разработка кода\Классы в C#\Работы\Гунькин Пресняков Лосев\School\obj\Debug\net9.0\School.dll
+\\collegeserver\учебные кабинеты\Кабинет 36\2026-2027\ИС-34к Разработка кода\Классы в C#\Работы\Гунькин Пресняков Лосев\School\obj\Debug\net9.0\refint\School.dll
+\\collegeserver\учебные кабинеты\Кабинет 36\2026-2027\ИС-34к Разработка кода\Классы в C#\Работы\Гунькин Пресняков Лосев\School\obj\Debug\net9.0\School.pdb
+\\collegeserver\учебные кабинеты\Кабинет 36\2026-2027\ИС-34к Разработка кода\Классы в C#\Работы\Гунькин Пресняков Лосев\School\obj\Debug\net9.0\School.genruntimeconfig.cache
+\\collegeserver\учебные кабинеты\Кабинет 36\2026-2027\ИС-34к Разработка кода\Классы в C#\Работы\Гунькин Пресняков Лосев\School\obj\Debug\net9.0\ref\School.dll

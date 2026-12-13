@@ -1,0 +1,72 @@
+Задание 4
+using circle.Models;
+
+Circle rad1 = new Circle
+{
+    Radius = 2   
+};
+
+Circle rad2 = new Circle
+{
+    Radius = 25.3  
+};
+
+Circle rad3 = new Circle
+{
+    Radius = 12.5    
+};
+
+Circle rad4 = new Circle
+{
+    Radius = 99    
+};
+
+Console.WriteLine($"Площадь круга, радиусом {rad1.Radius} у.е., равна {rad1.GetArea():F2} у.е.^2");
+Console.WriteLine($"Площадь круга, радиусом {rad2.Radius} у.е., равна {rad2.GetArea():F2} у.е.^2");
+Console.WriteLine($"Площадь круга, радиусом {rad3.Radius} у.е., равна {rad3.GetArea():F2} у.е.^2");
+Console.WriteLine($"Площадь круга, радиусом {rad4.Radius} у.е., равна {rad4.GetArea():F2} у.е.^2");
+=========================================================
+Задание 5
+using System;
+using count.Models;
+
+class Program
+{
+    static void Main()
+    {
+        Counter counter = new Counter();
+        
+        Console.WriteLine($"Начальное значение: {counter.Count}");
+        
+        for (int i = 1; i <= 3; i++)
+        {
+            counter.Increment();
+            Console.WriteLine("Повышение счётчика:");
+            Console.WriteLine($"Счётчик равен {counter.GetCount()}");
+        }
+    }
+}
+=========================================================
+Задание 6
+using System;
+using person.Models;
+
+class Program
+{
+    static void Main()
+    {
+        Person pers1 = new Person()
+        {
+            FirstName = "Глеб",
+            LastName = "Гунькин"
+        };
+        Person pers2 = new Person()
+        {
+            FirstName = "Бутон",
+            LastName = "Мальнев"
+        };
+        System.Console.WriteLine("Объединение");
+        System.Console.WriteLine(pers1.GetFullName());
+        System.Console.WriteLine(pers2.GetFullName());
+    }
+}

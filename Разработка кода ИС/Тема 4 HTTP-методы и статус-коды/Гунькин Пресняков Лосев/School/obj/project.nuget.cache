@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "nPiUpTCAZaQ=",
+  "success": true,
+  "projectFilePath": "D:\\3 курс\\Разработка кода ИС\\Тема 4 HTTP-методы и статус-коды\\Гунькин Пресняков Лосев\\School\\School.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Глеб Гунькин\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.10\\microsoft.aspnetcore.openapi.9.0.10.nupkg.sha512",
+    "C:\\Users\\Глеб Гунькин\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512",
+    "C:\\Users\\Глеб Гунькин\\.nuget\\packages\\scalar.aspnetcore\\2.17.3\\scalar.aspnetcore.2.17.3.nupkg.sha512"
+  ],
+  "logs": []
+}

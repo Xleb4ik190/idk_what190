@@ -43,10 +43,7 @@ class AddEditAppointmentActivity : BaseActivity() {
         spinnerStatus = findViewById(R.id.spinnerStatus)
         btnDelete = findViewById(R.id.btnDelete)
 
-        loadPetsToSpinner()
-
         val services = arrayOf("Вакцинация", "Осмотр", "Стрижка", "УЗИ")
-        // Используем нашу функцию для черного текста
         spinnerService.adapter = createBlackTextAdapter(this, services)
 
         val statuses = arrayOf("Запланировано", "В процессе", "Завершён")
@@ -56,7 +53,6 @@ class AddEditAppointmentActivity : BaseActivity() {
         if (editId != -1) {
             tvTitle.text = "Редактировать запись"
             btnDelete.visibility = View.VISIBLE
-            loadAppointment()
         } else {
             tvTitle.text = "Новая запись"
             btnDelete.visibility = View.GONE
@@ -64,18 +60,19 @@ class AddEditAppointmentActivity : BaseActivity() {
             etDate.setText(sdf.format(Date()))
         }
 
+        // Загружаем питомцев, и ТОЛЬКО ПОСЛЕ ЭТОГО (внутри корутины) загружаем саму запись
+        loadPetsToSpinnerAndAppointment()
+
         findViewById<ImageView>(R.id.btnBack).setOnClickListener { finish() }
         findViewById<MaterialButton>(R.id.btnSave).setOnClickListener { save() }
         btnDelete.setOnClickListener { showDeleteConfirmation() }
     }
 
-    // --- ВСПОМОГАТЕЛЬНАЯ ФУНКЦИЯ ДЛЯ ЧЕРНОГО ТЕКСТА И ОТСТУПОВ ---
     private fun createBlackTextAdapter(context: Context, items: Array<String>): ArrayAdapter<String> {
         return object : ArrayAdapter<String>(context, android.R.layout.simple_spinner_item, items) {
             override fun getView(position: Int, convertView: View?, parent: ViewGroup): View {
                 val view = super.getView(position, convertView, parent) as TextView
                 view.setTextColor(android.graphics.Color.BLACK)
-                // Добавляем отступы для самого поля Spinner (сверху/снизу по 12dp)
                 val density = context.resources.displayMetrics.density
                 val padding = (12 * density).toInt()
                 view.setPadding(view.paddingLeft, padding, view.paddingRight, padding)
@@ -86,19 +83,17 @@ class AddEditAppointmentActivity : BaseActivity() {
                 val view = super.getDropDownView(position, convertView, parent) as TextView
                 view.setTextColor(android.graphics.Color.BLACK)
                 view.setBackgroundColor(android.graphics.Color.WHITE)
-
-                // Добавляем отступы для элементов выпадающего списка (сверху/снизу по 16dp)
                 val density = context.resources.displayMetrics.density
                 val paddingVertical = (16 * density).toInt()
                 val paddingHorizontal = (12 * density).toInt()
                 view.setPadding(paddingHorizontal, paddingVertical, paddingHorizontal, paddingVertical)
-
                 return view
             }
         }
     }
 
-    private fun loadPetsToSpinner() {
+    // ОБЪЕДИНЕННАЯ ФУНКЦИЯ
+    private fun loadPetsToSpinnerAndAppointment() {
         lifecycleScope.launch {
             petsList = withContext(Dispatchers.IO) { db.shopDao().getAllPetsList() }
 
@@ -109,23 +104,24 @@ class AddEditAppointmentActivity : BaseActivity() {
             }
 
             spinnerPetName.adapter = createBlackTextAdapter(this@AddEditAppointmentActivity, petNames)
-        }
-    }
 
-    private fun loadAppointment() {
-        lifecycleScope.launch {
-            val a = withContext(Dispatchers.IO) { db.shopDao().getAppointmentById(editId) } ?: return@launch
-            etDate.setText(a.date)
+            // Если это редактирование, то загружаем данные записи теперь, когда адаптер точно установлен
+            if (editId != -1) {
+                val a = withContext(Dispatchers.IO) { db.shopDao().getAppointmentById(editId) }
+                if (a != null) {
+                    etDate.setText(a.date)
 
-            val petAdapter = spinnerPetName.adapter as ArrayAdapter<String>
-            val petPos = petAdapter.getPosition(a.petName)
-            if (petPos >= 0) spinnerPetName.setSelection(petPos)
+                    val petAdapter = spinnerPetName.adapter as ArrayAdapter<String>
+                    val petPos = petAdapter.getPosition(a.petName)
+                    if (petPos >= 0) spinnerPetName.setSelection(petPos)
 
-            val servicesAdapter = spinnerService.adapter as ArrayAdapter<String>
-            spinnerService.setSelection(servicesAdapter.getPosition(a.service))
+                    val servicesAdapter = spinnerService.adapter as ArrayAdapter<String>
+                    spinnerService.setSelection(servicesAdapter.getPosition(a.service))
 
-            val statusAdapter = spinnerStatus.adapter as ArrayAdapter<String>
-            spinnerStatus.setSelection(statusAdapter.getPosition(a.status))
+                    val statusAdapter = spinnerStatus.adapter as ArrayAdapter<String>
+                    spinnerStatus.setSelection(statusAdapter.getPosition(a.status))
+                }
+            }
         }
     }
 

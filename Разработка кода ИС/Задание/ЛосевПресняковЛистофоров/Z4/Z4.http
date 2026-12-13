@@ -1,0 +1,6 @@
+@Z4_HostAddress = http://localhost:5107
+
+GET {{Z4_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

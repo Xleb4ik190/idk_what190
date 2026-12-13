@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "jhBFzr+Sjus=",
+  "success": true,
+  "projectFilePath": "D:\\vs code\\02.09.26\\BookCatalog\\BookCatalog.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Xleb4ik190\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.14\\microsoft.aspnetcore.openapi.9.0.14.nupkg.sha512",
+    "C:\\Users\\Xleb4ik190\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512",
+    "C:\\Users\\Xleb4ik190\\.nuget\\packages\\scalar.aspnetcore\\2.17.2\\scalar.aspnetcore.2.17.2.nupkg.sha512"
+  ],
+  "logs": []
+}

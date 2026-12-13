@@ -1,0 +1,342 @@
+Задание 1
+
+public class Product
+{
+    public string Name {get; set;} = string.Empty;  
+}
+internal class Programm
+{
+    static void Main()
+    {
+        Product product1 = new Product();
+        product1.Name = "";
+        Product product2 = new Product();
+        product2.Name = "Чай";
+        Product product3 = new Product();
+        product3.Name = "Кока кола";
+        Product product4 = new Product();
+        product4.Name = "Фанта";
+        Product product5 = new Product();
+        product5.Name = "Спрайт";
+
+        System.Console.WriteLine("Список товаров: ");
+        System.Console.WriteLine(product1.Name);
+        System.Console.WriteLine(product2.Name);
+        System.Console.WriteLine(product3.Name);
+        System.Console.WriteLine(product4.Name);
+        System.Console.WriteLine(product5.Name);
+    }
+}
+
+Задание 2
+
+public class Person{
+    public string Name {get; set;} = string.Empty;  
+}
+internal class Programm
+{
+    static void Main()
+    {
+        Person person1 = new Person();
+        person1.Name = "Мальнев Бутон";
+        Person person2 = new Person();
+        person2.Name = "Гунькин Глеб";
+        Person person3 = new Person();
+        person3.Name = "Лосев Егор";
+        Person person4 = new Person();
+        person4.Name = "Пресняков Артём";
+        Person person5 = new Person();
+        person5.Name = "Мохова Дарья";
+
+        System.Console.WriteLine("Список людей: ");
+        System.Console.WriteLine(person1.Name);
+        System.Console.WriteLine(person2.Name);
+        System.Console.WriteLine(person3.Name);
+        System.Console.WriteLine(person4.Name);
+        System.Console.WriteLine(person5.Name);
+    }
+}
+
+Задание 3
+
+public class Car
+{
+    public string Brand {get; set;} = string.Empty; 
+    public double Speed {get; set;}
+}
+internal class Programm
+{
+    static void Main()
+    {
+        Car car1 = new Car();
+        car1.Brand = "BMW";
+        car1.Speed = 290;
+        Car car2 = new Car();
+        car2.Speed = 372;
+        car2.Brand = "Mercedes";
+        Car car3 = new Car();
+        car3.Speed = 195;
+        car3.Brand = "Lada";
+        Car car4 = new Car();
+        car4.Speed = 165;
+        car4.Brand = "Geely";
+        Car car5 = new Car();
+        car5.Speed = 407;
+        car5.Brand = "Bugatti";
+
+        System.Console.WriteLine("Список машин: ");
+        System.Console.WriteLine($"Скорость машины {car1.Brand} равна{car1.Brand}");
+        System.Console.WriteLine($"Скорость машины {car2.Brand} равна{car2.Brand}");
+        System.Console.WriteLine($"Скорость машины {car3.Brand} равна{car3.Brand}");
+        System.Console.WriteLine($"Скорость машины {car4.Brand} равна{car4.Brand}");
+        System.Console.WriteLine($"Скорость машины {car5.Brand} равна{car5.Brand}");
+    }
+}
+
+
+Задание 4
+
+public class Rectangle
+{
+    private int width;
+    public int Width
+    {
+        get { return width; }
+        set { width = value; }
+    }
+}
+internal class Program
+{
+    static void Main()
+    {
+        Rectangle rec1 = new Rectangle();
+        rec1.Width = 10;
+        Rectangle rec2 = new Rectangle();
+        rec2.Width = 15;
+        Rectangle rec3 = new Rectangle();
+        rec3.Width = 20;
+        Rectangle rec4 = new Rectangle();
+        rec4.Width = 25;
+        Rectangle rec5 = new Rectangle();
+        rec5.Width = 30;
+
+        System.Console.WriteLine(rec1.Width);
+        System.Console.WriteLine(rec2.Width);
+        System.Console.WriteLine(rec3.Width);
+        System.Console.WriteLine(rec4.Width);
+        System.Console.WriteLine(rec5.Width);
+    }
+}
+
+Задание 6
+
+public class Temperature
+{
+    public int Celsius;
+    
+    public int Plus()
+        {            
+            return Celsius + 5;
+        }
+    public int Minus()
+        {            
+            return Celsius - 5;
+        }
+}
+internal class Program
+{
+    static void Main()
+    {
+        Temperature temp1 = new Temperature();
+        temp1.Celsius = 20;
+        Temperature temp2 = new Temperature();
+        temp2.Celsius = 20;
+        Temperature temp3 = new Temperature();
+        temp3.Celsius = 20;
+        
+
+        System.Console.WriteLine($"Температура сегодня {temp1.Celsius}");
+        System.Console.WriteLine($"Температура вчера {temp2.Plus()}");
+        System.Console.WriteLine($"Температура Завтра {temp3.Minus()}");
+        
+    }
+}
+
+Задание 7
+
+public class BankAccount
+{
+    public double balance;
+    
+    public double Balance
+    {
+        get { return balance; }
+        set
+        {
+            if (value >= 0)
+            {
+                System.Console.WriteLine("Баланс не может быть отрицательным");
+                balance = value;
+            }
+        }
+    }
+}
+internal class Program
+{
+    static void Main()
+    {
+        BankAccount bank1 = new BankAccount();
+        bank1.Balance = 1500;
+        BankAccount bank2 = new BankAccount();
+        bank2.Balance = 100;
+        BankAccount bank3 = new BankAccount();
+        bank3.Balance = -1500;
+        
+
+        System.Console.WriteLine($"Баланс 1-го банка равен {bank1.balance}");
+        System.Console.WriteLine($"Баланс 2-го банка равен {bank2.Balance}");
+        System.Console.WriteLine($"Баланс 3-го банка равен {bank3.Balance}");
+        
+    }
+}
+
+Задание 8
+
+public class Product
+{
+    public double price;
+    
+    public double Price
+    {
+        get { return price; }
+        set
+        {      
+            if (value > 0)
+            {
+                price = value;
+            }
+            if (value <= 0)
+            {
+                price = price - value;
+            }
+        }
+    }
+}
+internal class Program
+{
+    static void Main()
+    {
+        Product product1 = new Product();
+        product1.Price = 1500;
+        Product product2 = new Product();
+        product2.Price = 100;
+        Product product3 = new Product();
+        product3.Price = -1500;
+        
+        System.Console.WriteLine($"Цена 1-го продукта равна {product1.Price}");
+        System.Console.WriteLine($"Цена 2-го продукта равна {product2.Price}");
+        System.Console.WriteLine($"Цена 3-го продукта равна {product3.Price}");
+    }
+}
+
+Задание 9
+
+public class Person
+{
+    public int age;
+    
+    public int Age
+    {
+        get { return age; }
+        set
+        {      
+            if (value > 120)
+            {
+                System.Console.WriteLine($"{value} больше 120 лет");
+                age = 0;
+            }
+            if (value < 0)
+            {
+               System.Console.WriteLine($"{value} меньше 0 лет");
+               age = 0;
+            }
+            if (value < 120 && value > 0)
+            {
+                age = value;
+            }
+        }
+    }
+}
+internal class Program
+{
+    static void Main()
+    {
+        Person pers1 = new Person();
+        pers1.Age = -10;
+        Person pers2 = new Person();
+        pers2.Age = 50;
+        Person pers3 = new Person();
+        pers3.Age = 130;
+        
+        System.Console.WriteLine($"Возраст 1-го человека {pers1.Age}");
+        System.Console.WriteLine($"Возраст 2-го человека {pers2.Age}");
+        System.Console.WriteLine($"Возраст 3-го человека {pers3.Age}");
+    }
+}
+
+Задание 10
+
+public class Playlist
+{
+    public int SongsCount { get; private set; }
+
+    public void AddSong()
+    {
+        SongsCount++;
+    }
+}
+
+internal class Program
+{
+    static void Main()
+    {
+        Playlist playlist = new Playlist();
+        playlist.AddSong();
+        playlist.AddSong();
+        playlist.AddSong();
+        playlist.AddSong();
+        //playlist.SongsCount = 10;
+        Console.WriteLine($"Кол-во песен в плейлисте: {playlist.SongsCount}");
+    }
+}
+
+Задание 11
+
+using System.Net;
+
+public class Order
+{
+    public string Status { get; private set; } 
+
+    public Order()
+    {
+        Status = "Создан";
+    }
+    public void MarkAsShipped()
+    {
+        Status = "Отправлен";
+    }
+}
+
+internal class Program
+{
+    static void Main()
+    {
+        Order ord = new Order();
+        System.Console.WriteLine($"Статус заказа: {ord.Status}");
+        System.Console.WriteLine($"Вызов метода");
+        ord.MarkAsShipped();
+        System.Console.WriteLine($"Статус заказа: {ord.Status}");
+    }
+}
+
